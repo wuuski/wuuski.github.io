@@ -5,7 +5,6 @@
 		{ name: "Art", href: "/portfolio" },
         { name: "Photo", href: "/photos" },
         { name: "Blog", href: "https://grippyslide.bearblog.dev", external: true },
-        { name: "Resume", href: "/resume.pdf", external: true },
         { name: "Contact", href: "/contact" },
 		
 		// { name: "Contact", href: "/contact" }
