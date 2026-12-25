@@ -3,6 +3,22 @@
 
 	const projects = [
 		{
+			title: 'Nook',
+			category: 'Product Design, Software',
+			image: '/nook500400.png',
+			alt: 'Nook',
+			href: 'https://nook-study.com/',
+			summary:
+				'Focus app that gets students started in one tap',
+			highlights: [
+				'cross-platform focus app for students with 120+ registered users',
+				'Designed Nib, a voice-activated AI study coach built on Claude',
+				'Out on iOS, Mac, Windows, Linux!'
+			],
+			tags: ['xCode', 'TypeScript', 'Claude', 'Design', 'Software'],
+			linkText: 'Try Nook'
+		},
+		{
 			title: 'Image Popularity Prediction',
 			category: 'Machine learning · Computer vision',
 			image: '/yolo2.webp',
