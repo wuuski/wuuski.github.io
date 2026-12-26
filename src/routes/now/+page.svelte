@@ -4,13 +4,14 @@
 	const currently = [
 		'Cofounder at Nook',
 		'Studying Data Science at UC Berkeley',
-		'Building stronger foundations in algorithms, math, and machine learning'
+		'Trying to get better at art and CS'
 	];
 
 	const work = [
-		'Modeling avian botulism risk with the National Park Service',
-		'Integrating ecological, weather, satellite, and bird-observation data',
-		'Exploring thoughtful productivity tools through Nook'
+		'Leading CS Kickstart Leadership 2027',
+		'Data science + ML Consulting with SAAS Berkeley',
+		'Exploring thoughtful productivity tools through Nook',
+		'Rotting at the OCF'
 	];
 
 	const hobbies = [
@@ -51,8 +52,7 @@
                 <h1>/now</h1>
         
                 <p class="intro">
-                    A little snapshot of what I’m working on, thinking about, and enjoying
-                    right now.
+                    A snapshot of what's going on in my life right Now! Last updated: 12/25/2026
                 </p>
             </div>
         </header>

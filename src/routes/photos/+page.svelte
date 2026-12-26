@@ -151,8 +151,7 @@
 			<h1>Photos</h1>
 
 			<p class="intro">
-				A collection of moments, places, and little details that made me stop
-				and look twice.
+				Trying to get better at photography! 📸 Canon EOS 50D + iPhone 15 Pro Max
 			</p>
 		</header>
 
